@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+  <head>
+
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Residence Selection Form</title>
+
+    <style>
+
+  label {
+    display: block;
+    margin-bottom: 10px;
+  }
+  input[type="text"] {
+    margin-bottom: 20px;
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  input[type="submit"] {
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  input[type="submit"]:hover {
+    background-color: #3e8e41;
+  }
+</style>
+  <title>Police partnership registration form</title>
+</head>
+<body>
+  <h1>POLICE PARTNERSHIP Registration Form</h1>
+
+  <form action="mailto: pholosoleny@gmail.com" method="post" enctype="text/plain">
+
+    <label for="name">Names in full:</label>
+    <input type="text" id="name" name="name"><br><br>
+
+    <label for="contact">Contact:</label>
+    <input type="number" id="contact" name="id"><br><br>
+ 
+    <label for="gender">Gender</label>
+    <select id="gender" name="gender">
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+    </select><br><br>
+
+    <label for="course">Course applied for:</label>
+    <select id="course" name="course">
+      <option value="auto">Auto motive engineering</option>
+      <option value="brick">Brick laying</option>
+    </select><br><br>
+
+      <label for="place">Place of Residence:</label><br />
+
+      <select name="place" id="place" required>
+
+        <option value="">--Select--</option>
+
+        <option value="Hukuntsi">Hukuntsi</option>
+
+        <option value="Lehututu">Lehututu</option></select
+
+      ><br />
+
+
+
+      <div id="northSouthDiv" class="hidden">
+
+        <label for="region">Region NB: The north and south sides are separated by the main road that comes into Lehututu and goes all the way to Lehututu JSS</label><br />
+
+        <select name="region" id="region">
+
+          <option value="">--Select--</option>
+
+          <option value="North">North</option>
+
+          <option value="South">South</option>
+
+        </select>
+
+      </div>
+
+
+
+     <input type="submit" value="Send">
+
+
+
+    <script>
+
+      const placeSelect = document.getElementById("place");
+
+      const northSouthDiv = document.getElementById("northSouthDiv");
+
+      const regionSelect = document.getElementById("region");
+
+
+
+      placeSelect.addEventListener("change", function () {
+
+        regionSelect.value = "";
+
+        if (this.value === "Lehututu") {
+
+          northSouthDiv.classList.remove("hidden");
+
+        } else {
+
+          northSouthDiv.classList.add("hidden");
+
+        }
+
+      });
+
+
+
+      regionSelect.addEventListener("change", function () {
+
+        if (this.value === "North") {
+
+          alert("Botlhale jwa phale");
+
+        } else if (this.value === "South") {
+
+          alert("Tshegama");
+
+        }
+
+      });
+
+    </script>
+   </form> 
+
+  </body>
+
+</html>
+
